@@ -1,0 +1,8 @@
+# PlatformIO
+.pio/
+.vscode/
+# Editor / OS
+.idea/
+.DS_Store
+# Local secrets (keep real Wi-Fi/API keys out of git)
+secrets.h
